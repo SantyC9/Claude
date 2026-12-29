@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+*.pyo
+Sync-And-Push-Skills.bat
+Push-Skills-To-GitHub.bat

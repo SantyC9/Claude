@@ -1,0 +1,32 @@
+LETTHALDEV / STUD + VOXEL — SHARE EDITION
+
+This is a standalone adaptation of the modeling workflow used for Monkey. It is not the full set of private game skills or an official LihFolk release.
+
+QUICK START
+
+1. Extract the archive into your project folder. If your Claude client supports Skills, register the skill using the client's supported method. Otherwise, give your coding agent the path to letthaldev-stud-voxel/SKILL.md and make sure it can read all the included subfolders.
+2. Explain your game's concept, dimensions, visual style and target devices. Attach real visual references.
+3. Connect Blender MCP using the supported setup procedure and verify that the agent can see the correct scene. Do not grant unreviewed scripts or plugins access.
+4. Copy and send the following prompt to Claude or your coding agent.
+
+COPY-PASTE PROMPT
+
+Thoroughly study letthaldev-stud-voxel/SKILL.md, every document in references/, and all the actual GLB models in examples/. Open the models and inspect their geometry, proportions, UVs, materials, construction, renders and source generators. Study both optimization demonstrations separately.
+
+Do not just list the files. Explain what you learned from the content and geometry you actually inspected. Do not run unreviewed third-party scripts. Do not modify the existing scene without a backup.
+
+Then adapt the skill's rules to my own game and visual references. Create one real, editable 3D model in Blender. Start with the silhouette, build the primary and secondary structural forms, and only then add smaller details. Use a tiled square stud texture rather than individual geometry for each stud. Check UV density, materials, silhouette, colors and scale.
+
+Render the actual model from multiple angles. Compare it with the reference and fix specific visual differences. Then optimize it without compromising the silhouette, UVs or moving parts. Report the triangle count, mesh count and material count before and after optimization. Do not blindly apply Decimate to the entire scene.
+
+Save an editable .blend file and export a GLB if the available tools support it. Reopen and inspect the exported asset. If a Roblox Studio connection has been verified, test the import, collisions and visual appearance. Otherwise, do not claim that the asset has been tested in Roblox.
+
+Once the result meets the quality standard, update the project-specific skill with the validated example so future assets can follow the same workflow.
+
+IMPORTANT
+
+The GLB files in this archive are actual 3D models, not images. All seven GLBs were reopened and checked locally. The package contains four separate artistic reference assets and three optimization demonstration files.
+
+The included textures were created independently. Ready-to-use animations, in-game VFX controllers and FPS benchmarks are not included. Blender and Roblox Studio were not available in the environment used to prepare this package; the previews were rendered offline from the actual geometry.
+
+Credit for the underlying artistic approach: LihFolk Studios. Obtain original LihFolk assets separately through authorized sources.
